@@ -1,0 +1,26 @@
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Build & IDE directories
+target/
+out/
+build/
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+hs_err_pid*
