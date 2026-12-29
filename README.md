@@ -51,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Venkatreddy71/DSA/tree/main/3411-maximum-subarray-with-equal-products) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/Venkatreddy71/DSA/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
